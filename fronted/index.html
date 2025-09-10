@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neonify Music</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">Neonify</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Inicio</a></li>
+        <li><a href="explore.html">Explorar</a></li>
+        <li><a href="library.html">Biblioteca</a></li>
+        <li><a href="now-playing.html">Reproduciendo</a></li>
+        <li><a href="profile.html">Perfil</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sección principal -->
+  <main class="main-content">
+    <section class="welcome">
+      <h2>Bienvenido a Neonify</h2>
+      <p>Descubre tu música favorita y crea playlists increíbles.</p>
+    </section>
+
+    <section class="top-hits">
+      <h3>Top Hits</h3>
+      <div class="songs-grid" id="top-hits">
+        <!-- Canciones cargadas desde JS -->
+      </div>
+    </section>
+
+    <section class="recommendations">
+      <h3>Recomendaciones para ti</h3>
+      <div class="songs-grid" id="recommendations">
+        <!-- Canciones cargadas desde JS -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Player fijo -->
+  <div id="player-container">
+    <div id="player-info">
+      <span id="song-title">Selecciona una canción</span> - <span id="song-artist"></span>
+    </div>
+    
+<div id="player-controls">
+  <button id="play"><i class="fas fa-play"></i></button>
+  <button id="pause"><i class="fas fa-pause"></i></button>
+  <button id="next"><i class="fas fa-forward"></i></button>
+  <button id="prev"><i class="fas fa-backward"></i></button>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+
+
+</body>
+</html>

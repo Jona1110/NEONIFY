@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil - Neonify Music</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">Neonify</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="explore.html">Explorar</a></li>
+        <li><a href="library.html">Biblioteca</a></li>
+        <li><a href="now-playing.html">Reproduciendo</a></li>
+        <li><a href="profile.html" class="active">Perfil</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-content profile-content">
+    <section class="user-info">
+      <img src="https://via.placeholder.com/150.png?text=Avatar" alt="Avatar usuario" class="avatar">
+      <h2 id="user-name">Nombre de Usuario</h2>
+      <p id="user-email">email@usuario.com</p>
+    </section>
+
+    <section class="stats-section">
+      <h2>Estadísticas</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <h3 id="total-songs">0</h3>
+          <p>Canciones escuchadas</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="total-playlists">0</h3>
+          <p>Playlists creadas</p>
+        </div>
+        <div class="stat-card">
+          <h3 id="total-hours">0</h3>
+          <p>Horas de reproducción</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="public-playlists">
+      <h2>Playlists públicas</h2>
+      <div class="songs-grid" id="public-playlists">
+        <!-- Playlists públicas del usuario -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Player fijo -->
+  <div id="player-container">
+    <div id="player-info">
+      <span id="song-title">Selecciona una canción</span> - <span id="song-artist"></span>
+    </div>
+    
+  <div id="player-controls">
+  <button id="play"><i class="fas fa-play"></i></button>
+  <button id="pause"><i class="fas fa-pause"></i></button>
+  <button id="next"><i class="fas fa-forward"></i></button>
+  <button id="prev"><i class="fas fa-backward"></i></button>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script type="module" src="js/player.js"></script>
+  <script type="module" src="js/api.js"></script>
+  <script type="module" src="js/main.js"></script>
+  
+
+</body>
+</html>
